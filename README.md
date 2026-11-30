@@ -2,7 +2,7 @@
 
 # Hi, I'm TANMAY SINGH
 
-**Final-year B.E. (AI & Data Science) student · Aspiring AI Engineer**
+**Final-year B.E. (AI & Data Science) student · AI Engineer**
 
 Bengaluru, Karnataka, India
 
@@ -23,7 +23,7 @@ Bengaluru, Karnataka, India
 I'm a final-year B.E. student in **Artificial Intelligence and Data Science** who builds AI software that solves practical problems.
 
 - Skilled in **Python, machine learning, deep learning, computer vision** and **web development**
-- Built a gesture-controlled game, a self-learning game-testing agent and an AI shopping assistant with secure test payments
+- Built a 99%-accurate gesture game controller, a reinforcement learning bug-hunting agent and an AI shopping assistant with secure test payments
 - Currently seeking an **entry-level AI Engineer** role
 
 ---
@@ -68,7 +68,7 @@ A reinforcement learning agent that plays a Mario-style Pygame game on its own t
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 - Trained a **PPO reinforcement learning agent** for **16 million steps** across **8 parallel environments** to explore a Mario-style game, raising level completion from **46.8% to 56.6%** over 500 runs
-- Developed a runtime glitch detector using **13 game-state rules** to catch movement, clipping, score, and coin bugs, saving screenshot, GIF, and PDF evidence for each bug
+- Developed a runtime glitch detector using **13 game-state rules** to catch movement, clipping, score, and coin bugs, saving screenshot, GIF, and PDF evidence for each bug; caught all **6 injected faults** with **zero false alarms**
 - Built a live **Flask and Socket.IO dashboard** streaming AI gameplay, actions, rewards, and detected glitches
 
 ### [CNN-Based Gesture Controlled Pac-Man](https://github.com/TanmaySingh2711/gesture-controlled-game)
@@ -136,6 +136,12 @@ A Pac-Man-style maze game you steer with hand gestures in front of a webcam.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+
+---
+
+## PUBLICATIONS
+
+- **Glitch Hunter: Autonomous Game Testing Using Reinforcement Learning**, Aryan Kumar, Suman G, **Tanmay Singh**, Pavana H · *IOSR Journal of Computer Engineering (IOSR-JCE)*, Vol. 28, Issue 6 (2026) · [View Paper](https://doi.org/10.9790/0661-2806014249)
 
 ---
 
